@@ -149,7 +149,7 @@ export default function PricingTable() {
               }`}
             >
               {plan.badge && (
-                <div className="absolute -top-3 left-1/2 -translate-x-1/2 rounded-full bg-accent px-4 py-1 text-xs font-semibold text-white">
+                <div className="absolute -top-3 left-1/2 -translate-x-1/2 rounded-full bg-accent px-4 py-1 text-xs font-semibold text-neutral-950">
                   {plan.badge}
                 </div>
               )}
@@ -185,7 +185,7 @@ export default function PricingTable() {
                 href={plan.ctaHref}
                 className={`mb-6 block rounded-xl py-3 text-center text-sm font-semibold transition-colors ${
                   plan.highlight
-                    ? "bg-accent text-white hover:bg-accent-hover"
+                    ? "bg-accent text-neutral-950 hover:bg-accent-hover"
                     : "border border-border bg-background text-foreground hover:border-accent/30 hover:bg-accent-subtle"
                 }`}
               >

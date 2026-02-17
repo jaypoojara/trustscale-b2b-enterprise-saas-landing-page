@@ -5,21 +5,21 @@
 ## Brand Identity
 
 - **Personality**: Professional, authoritative, trustworthy, modern
-- **Color Palette**: "Arctic Steel" — Bright cyan (#06B6D4) primary with warm amber (#F59E0B) accents on cool ice-white (#F8FAFC) backgrounds, deep arctic dark sections (#082F49)
+- **Color Palette**: "Warm Authority" — Rich amber gold (#D97706) primary with warm amber (#F59E0B) highlights on warm white (#FAFAF9) backgrounds, warm dark sections (#1C1917)
 - **Fonts**: Space Grotesk (headings) + DM Sans (body text)
-- **Design Style**: Clean, minimal, ultra-professional with subtle cyan grid patterns and icy radial glows
+- **Design Style**: Confident, approachable, warm enterprise feel with amber-tinted grid patterns and golden radial glows. Dark text on gold buttons.
 
 ## Color System (CSS Variables)
 
 | Variable | Light Mode | Purpose |
 |----------|-----------|---------|
-| `--accent` | #06B6D4 (Cyan) | Primary brand color |
-| `--highlight` | #F59E0B (Amber) | CTAs, badges, trust signals |
-| `--foreground` | #0F172A (Slate 900) | Text color |
-| `--background` | #F8FAFC (Cool White) | Page background |
-| `--surface` | #F0F9FF (Ice Blue) | Alternate section backgrounds |
-| `--dark` | #082F49 (Deep Arctic) | Dark section backgrounds |
-| `--border` | #E2E8F0 | Borders and dividers |
+| `--accent` | #D97706 (Amber Gold) | Primary brand color |
+| `--highlight` | #F59E0B (Bright Amber) | Special badges, pops |
+| `--foreground` | #1C1917 (Warm Black) | Text color |
+| `--background` | #FAFAF9 (Warm White) | Page background |
+| `--surface` | #F5F5F4 (Stone 100) | Alternate section backgrounds |
+| `--dark` | #1C1917 (Warm Dark) | Dark section backgrounds |
+| `--border` | #E7E5E4 (Stone 200) | Borders and dividers |
 
 ## Pages
 
@@ -78,4 +78,4 @@
 ## Recent Changes
 
 - 2026-02-17: Created complete TrustScale B2B Enterprise SaaS landing page template with all 11 sections
-- 2026-02-17: Updated color theme from "Midnight Jade" (teal) to "Arctic Steel" (cyan) — bright cyan accent, ice-blue surfaces, deep arctic dark sections
+- 2026-02-17: Updated color theme to "Warm Authority" — amber gold accent, warm stone neutrals, approachable dark sections

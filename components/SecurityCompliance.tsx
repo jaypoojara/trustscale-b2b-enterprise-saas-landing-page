@@ -135,7 +135,7 @@ export default function SecurityCompliance() {
             </div>
             <a
               href="#contact"
-              className="shrink-0 rounded-xl bg-accent px-6 py-3 font-semibold text-white transition-colors hover:bg-accent-hover"
+              className="shrink-0 rounded-xl bg-accent px-6 py-3 font-semibold text-neutral-950 transition-colors hover:bg-accent-hover"
             >
               Request Security Review
             </a>

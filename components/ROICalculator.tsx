@@ -142,7 +142,7 @@ export default function ROICalculator() {
                 </div>
                 <div className="flex items-center justify-between">
                   <span className="text-sm text-slate-400">Net Savings</span>
-                  <span className="font-semibold text-emerald-400">
+                  <span className="font-semibold text-amber-400">
                     {formatCurrency(netSavings)}/yr
                   </span>
                 </div>
@@ -150,7 +150,7 @@ export default function ROICalculator() {
                   <span className="text-sm text-slate-400">
                     Return on Investment
                   </span>
-                  <span className="rounded-lg bg-emerald-500/20 px-3 py-1 font-[family-name:var(--font-display)] text-lg font-bold text-emerald-400">
+                  <span className="rounded-lg bg-amber-500/20 px-3 py-1 font-[family-name:var(--font-display)] text-lg font-bold text-amber-400">
                     {roiPercent}% ROI
                   </span>
                 </div>
@@ -160,7 +160,7 @@ export default function ROICalculator() {
               <div className="pt-4">
                 <a
                   href="#contact"
-                  className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-accent px-6 py-3.5 font-semibold text-white transition-all hover:bg-accent-hover"
+                  className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-accent px-6 py-3.5 font-semibold text-neutral-950 transition-all hover:bg-accent-hover"
                 >
                   Get a Custom ROI Report
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">

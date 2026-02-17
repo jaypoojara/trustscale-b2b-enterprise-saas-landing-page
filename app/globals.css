@@ -1,40 +1,40 @@
 @import "tailwindcss";
 
 :root {
-  --background: #F8FAFC;
-  --foreground: #0F172A;
-  --muted: #64748B;
-  --accent: #06B6D4;
-  --accent-hover: #0891B2;
-  --accent-light: #CFFAFE;
-  --accent-subtle: #ECFEFF;
+  --background: #FAFAF9;
+  --foreground: #1C1917;
+  --muted: #78716C;
+  --accent: #D97706;
+  --accent-hover: #B45309;
+  --accent-light: #FEF3C7;
+  --accent-subtle: #FFFBEB;
   --highlight: #F59E0B;
   --highlight-hover: #D97706;
   --highlight-light: #FEF3C7;
-  --surface: #F0F9FF;
-  --border: #E2E8F0;
+  --surface: #F5F5F4;
+  --border: #E7E5E4;
   --card: #FFFFFF;
-  --dark: #082F49;
-  --dark-secondary: #0C4A6E;
+  --dark: #1C1917;
+  --dark-secondary: #292524;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0B1120;
-    --foreground: #E2E8F0;
-    --muted: #94A3B8;
-    --accent: #22D3EE;
-    --accent-hover: #06B6D4;
-    --accent-light: #164E63;
-    --accent-subtle: #0F172A;
-    --highlight: #38BDF8;
-    --highlight-hover: #0EA5E9;
-    --highlight-light: #0C4A6E;
-    --surface: #1E293B;
-    --border: #334155;
-    --card: #1E293B;
-    --dark: #020617;
-    --dark-secondary: #0F172A;
+    --background: #1C1917;
+    --foreground: #FAFAF9;
+    --muted: #A8A29E;
+    --accent: #FBBF24;
+    --accent-hover: #F59E0B;
+    --accent-light: #451A03;
+    --accent-subtle: #292524;
+    --highlight: #FCD34D;
+    --highlight-hover: #FBBF24;
+    --highlight-light: #451A03;
+    --surface: #292524;
+    --border: #44403C;
+    --card: #292524;
+    --dark: #0C0A09;
+    --dark-secondary: #1C1917;
   }
 }
 
@@ -96,14 +96,14 @@ body {
 /* Grid background pattern */
 .grid-pattern {
   background-image:
-    linear-gradient(rgba(6, 182, 212, 0.04) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(6, 182, 212, 0.04) 1px, transparent 1px);
+    linear-gradient(rgba(217, 119, 6, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(217, 119, 6, 0.04) 1px, transparent 1px);
   background-size: 64px 64px;
 }
 
 /* Radial glow effect */
 .radial-glow {
-  background: radial-gradient(ellipse 600px 400px at 50% 0%, rgba(6, 182, 212, 0.1), transparent);
+  background: radial-gradient(ellipse 600px 400px at 50% 0%, rgba(217, 119, 6, 0.08), transparent);
 }
 
 /* Slider styling */
