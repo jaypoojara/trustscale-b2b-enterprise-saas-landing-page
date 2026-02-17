@@ -18,7 +18,7 @@ export default function Navbar() {
         {/* Logo */}
         <a href="#" className="flex items-center gap-2.5">
           <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-accent">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#0A0A0A" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
               <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
             </svg>
           </div>
@@ -50,7 +50,7 @@ export default function Navbar() {
           </a>
           <a
             href="#contact"
-            className="rounded-lg bg-accent px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-accent-hover"
+            className="rounded-lg bg-accent px-4 py-2 text-sm font-semibold text-neutral-950 transition-colors hover:bg-accent-hover"
           >
             Contact Sales
           </a>
@@ -97,7 +97,7 @@ export default function Navbar() {
               </a>
               <a
                 href="#contact"
-                className="rounded-lg bg-accent px-4 py-2.5 text-center text-sm font-semibold text-white"
+                className="rounded-lg bg-accent px-4 py-2.5 text-center text-sm font-semibold text-neutral-950"
               >
                 Contact Sales
               </a>

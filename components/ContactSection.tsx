@@ -222,7 +222,7 @@ export default function ContactSection() {
 
                 <button
                   type="submit"
-                  className="w-full rounded-xl bg-accent py-3 text-sm font-semibold text-white transition-colors hover:bg-accent-hover"
+                  className="w-full rounded-xl bg-accent py-3 text-sm font-semibold text-neutral-950 transition-colors hover:bg-accent-hover"
                 >
                   Request a Demo
                 </button>

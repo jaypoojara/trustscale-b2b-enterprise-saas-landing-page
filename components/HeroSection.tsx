@@ -17,7 +17,7 @@ export default function HeroSection() {
           {/* Headline */}
           <h1 className="mb-6 font-[family-name:var(--font-display)] text-4xl font-bold leading-[1.1] tracking-tight text-foreground sm:text-5xl md:text-6xl lg:text-7xl">
             Enterprise Security{" "}
-            <span className="bg-gradient-to-r from-cyan-500 to-sky-400 bg-clip-text text-transparent">
+            <span className="bg-gradient-to-r from-amber-500 to-yellow-400 bg-clip-text text-transparent">
               Infrastructure
             </span>{" "}
             That Scales With You
@@ -34,7 +34,7 @@ export default function HeroSection() {
           <div className="flex flex-col items-center justify-center gap-4 sm:flex-row">
             <a
               href="#pricing"
-              className="inline-flex items-center gap-2 rounded-xl bg-accent px-7 py-3.5 text-base font-semibold text-white shadow-lg shadow-accent/25 transition-all hover:bg-accent-hover hover:shadow-xl hover:shadow-accent/30"
+              className="inline-flex items-center gap-2 rounded-xl bg-accent px-7 py-3.5 text-base font-semibold text-neutral-950 shadow-lg shadow-accent/25 transition-all hover:bg-accent-hover hover:shadow-xl hover:shadow-accent/30"
             >
               Start Free Trial
               <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
