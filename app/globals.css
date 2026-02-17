@@ -1,40 +1,40 @@
 @import "tailwindcss";
 
 :root {
-  --background: #FAFAF9;
-  --foreground: #1C1917;
-  --muted: #78716C;
-  --accent: #D97706;
-  --accent-hover: #B45309;
-  --accent-light: #FEF3C7;
-  --accent-subtle: #FFFBEB;
-  --highlight: #F59E0B;
-  --highlight-hover: #D97706;
-  --highlight-light: #FEF3C7;
-  --surface: #F5F5F4;
-  --border: #E7E5E4;
+  --background: #FAFAFA;
+  --foreground: #374151;
+  --muted: #6B7280;
+  --accent: #84CC16;
+  --accent-hover: #65A30D;
+  --accent-light: #ECFCCB;
+  --accent-subtle: #F7FEE7;
+  --highlight: #A3E635;
+  --highlight-hover: #84CC16;
+  --highlight-light: #ECFCCB;
+  --surface: #F5F5F5;
+  --border: #E5E5E5;
   --card: #FFFFFF;
-  --dark: #1C1917;
-  --dark-secondary: #292524;
+  --dark: #F0FDF4;
+  --dark-secondary: #ECFCCB;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #1C1917;
-    --foreground: #FAFAF9;
-    --muted: #A8A29E;
-    --accent: #FBBF24;
-    --accent-hover: #F59E0B;
-    --accent-light: #451A03;
-    --accent-subtle: #292524;
-    --highlight: #FCD34D;
-    --highlight-hover: #FBBF24;
-    --highlight-light: #451A03;
-    --surface: #292524;
-    --border: #44403C;
-    --card: #292524;
-    --dark: #0C0A09;
-    --dark-secondary: #1C1917;
+    --background: #1C2520;
+    --foreground: #E8EDE9;
+    --muted: #9CA3A0;
+    --accent: #A3E635;
+    --accent-hover: #84CC16;
+    --accent-light: #365314;
+    --accent-subtle: #223028;
+    --highlight: #BEF264;
+    --highlight-hover: #A3E635;
+    --highlight-light: #365314;
+    --surface: #223028;
+    --border: #3A4A40;
+    --card: #223028;
+    --dark: #182220;
+    --dark-secondary: #1C2520;
   }
 }
 
@@ -96,14 +96,14 @@ body {
 /* Grid background pattern */
 .grid-pattern {
   background-image:
-    linear-gradient(rgba(217, 119, 6, 0.04) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(217, 119, 6, 0.04) 1px, transparent 1px);
+    linear-gradient(rgba(132, 204, 22, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(132, 204, 22, 0.04) 1px, transparent 1px);
   background-size: 64px 64px;
 }
 
 /* Radial glow effect */
 .radial-glow {
-  background: radial-gradient(ellipse 600px 400px at 50% 0%, rgba(217, 119, 6, 0.08), transparent);
+  background: radial-gradient(ellipse 600px 400px at 50% 0%, rgba(132, 204, 22, 0.08), transparent);
 }
 
 /* Slider styling */

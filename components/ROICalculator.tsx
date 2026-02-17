@@ -27,14 +27,14 @@ export default function ROICalculator() {
         {/* Section Header */}
         <div className="mx-auto mb-16 max-w-2xl text-center">
           <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-accent/30 bg-accent/10 px-3 py-1">
-            <span className="text-xs font-semibold uppercase tracking-wider text-accent">
+            <span className="text-xs font-semibold uppercase tracking-wider text-accent-hover">
               ROI Calculator
             </span>
           </div>
-          <h2 className="mb-4 font-[family-name:var(--font-display)] text-3xl font-bold tracking-tight text-white sm:text-4xl">
+          <h2 className="mb-4 font-[family-name:var(--font-display)] text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
             See your return before you invest
           </h2>
-          <p className="text-lg text-slate-400">
+          <p className="text-lg text-muted">
             Adjust the sliders to estimate how much TrustScale can save your
             organization annually.
           </p>
@@ -42,14 +42,14 @@ export default function ROICalculator() {
 
         <div className="mx-auto grid max-w-5xl gap-8 lg:grid-cols-2">
           {/* Sliders Panel */}
-          <div className="space-y-8 rounded-2xl border border-white/10 bg-dark-secondary p-8">
+          <div className="space-y-8 rounded-2xl border border-border bg-card p-8">
             {/* Employees Slider */}
             <div>
               <div className="mb-3 flex items-center justify-between">
-                <label className="text-sm font-medium text-slate-300">
+                <label className="text-sm font-medium text-foreground">
                   Number of Employees
                 </label>
-                <span className="rounded-lg bg-accent/10 px-3 py-1 font-[family-name:var(--font-display)] text-sm font-bold text-accent">
+                <span className="rounded-lg bg-accent/10 px-3 py-1 font-[family-name:var(--font-display)] text-sm font-bold text-accent-hover">
                   {employees.toLocaleString()}
                 </span>
               </div>
@@ -62,7 +62,7 @@ export default function ROICalculator() {
                 onChange={(e) => setEmployees(Number(e.target.value))}
                 className="w-full"
               />
-              <div className="mt-1 flex justify-between text-xs text-slate-500">
+              <div className="mt-1 flex justify-between text-xs text-muted">
                 <span>10</span>
                 <span>5,000</span>
               </div>
@@ -71,10 +71,10 @@ export default function ROICalculator() {
             {/* Average Salary Slider */}
             <div>
               <div className="mb-3 flex items-center justify-between">
-                <label className="text-sm font-medium text-slate-300">
+                <label className="text-sm font-medium text-foreground">
                   Average Annual Salary
                 </label>
-                <span className="rounded-lg bg-accent/10 px-3 py-1 font-[family-name:var(--font-display)] text-sm font-bold text-accent">
+                <span className="rounded-lg bg-accent/10 px-3 py-1 font-[family-name:var(--font-display)] text-sm font-bold text-accent-hover">
                   {formatCurrency(avgSalary)}
                 </span>
               </div>
@@ -87,7 +87,7 @@ export default function ROICalculator() {
                 onChange={(e) => setAvgSalary(Number(e.target.value))}
                 className="w-full"
               />
-              <div className="mt-1 flex justify-between text-xs text-slate-500">
+              <div className="mt-1 flex justify-between text-xs text-muted">
                 <span>$30K</span>
                 <span>$200K</span>
               </div>
@@ -96,10 +96,10 @@ export default function ROICalculator() {
             {/* Hours Saved Slider */}
             <div>
               <div className="mb-3 flex items-center justify-between">
-                <label className="text-sm font-medium text-slate-300">
+                <label className="text-sm font-medium text-foreground">
                   Hours Saved Per Employee/Week
                 </label>
-                <span className="rounded-lg bg-accent/10 px-3 py-1 font-[family-name:var(--font-display)] text-sm font-bold text-accent">
+                <span className="rounded-lg bg-accent/10 px-3 py-1 font-[family-name:var(--font-display)] text-sm font-bold text-accent-hover">
                   {hoursSaved}h
                 </span>
               </div>
@@ -112,7 +112,7 @@ export default function ROICalculator() {
                 onChange={(e) => setHoursSaved(Number(e.target.value))}
                 className="w-full"
               />
-              <div className="mt-1 flex justify-between text-xs text-slate-500">
+              <div className="mt-1 flex justify-between text-xs text-muted">
                 <span>1h</span>
                 <span>20h</span>
               </div>
@@ -120,37 +120,37 @@ export default function ROICalculator() {
           </div>
 
           {/* Results Panel */}
-          <div className="flex flex-col justify-center rounded-2xl border border-accent/20 bg-gradient-to-br from-accent/10 to-transparent p-8">
+          <div className="flex flex-col justify-center rounded-2xl border border-accent/20 bg-gradient-to-br from-accent/10 to-accent-subtle p-8">
             <div className="space-y-6">
               {/* Annual Savings */}
               <div>
-                <p className="mb-1 text-sm font-medium text-slate-400">
+                <p className="mb-1 text-sm font-medium text-muted">
                   Estimated Annual Savings
                 </p>
-                <p className="font-[family-name:var(--font-display)] text-4xl font-bold text-white sm:text-5xl">
+                <p className="font-[family-name:var(--font-display)] text-4xl font-bold text-foreground sm:text-5xl">
                   {formatCurrency(annualSavings)}
                 </p>
               </div>
 
               {/* Breakdown */}
-              <div className="space-y-3 border-t border-white/10 pt-6">
+              <div className="space-y-3 border-t border-accent/20 pt-6">
                 <div className="flex items-center justify-between">
-                  <span className="text-sm text-slate-400">Platform Cost</span>
-                  <span className="font-medium text-slate-300">
+                  <span className="text-sm text-muted">Platform Cost</span>
+                  <span className="font-medium text-foreground">
                     {formatCurrency(platformCost)}/yr
                   </span>
                 </div>
                 <div className="flex items-center justify-between">
-                  <span className="text-sm text-slate-400">Net Savings</span>
-                  <span className="font-semibold text-amber-400">
+                  <span className="text-sm text-muted">Net Savings</span>
+                  <span className="font-semibold text-green-700">
                     {formatCurrency(netSavings)}/yr
                   </span>
                 </div>
                 <div className="flex items-center justify-between">
-                  <span className="text-sm text-slate-400">
+                  <span className="text-sm text-muted">
                     Return on Investment
                   </span>
-                  <span className="rounded-lg bg-amber-500/20 px-3 py-1 font-[family-name:var(--font-display)] text-lg font-bold text-amber-400">
+                  <span className="rounded-lg bg-green-100 px-3 py-1 font-[family-name:var(--font-display)] text-lg font-bold text-green-700">
                     {roiPercent}% ROI
                   </span>
                 </div>
@@ -160,7 +160,7 @@ export default function ROICalculator() {
               <div className="pt-4">
                 <a
                   href="#contact"
-                  className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-accent px-6 py-3.5 font-semibold text-neutral-950 transition-all hover:bg-accent-hover"
+                  className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-accent px-6 py-3.5 font-semibold text-green-900 transition-all hover:bg-accent-hover"
                 >
                   Get a Custom ROI Report
                   <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">

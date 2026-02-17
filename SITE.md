@@ -5,21 +5,21 @@
 ## Brand Identity
 
 - **Personality**: Professional, authoritative, trustworthy, modern
-- **Color Palette**: "Warm Authority" — Rich amber gold (#D97706) primary with warm amber (#F59E0B) highlights on warm white (#FAFAF9) backgrounds, warm dark sections (#1C1917)
+- **Color Palette**: "Fresh Lime" — Electric lime (#84CC16) primary with bright lime (#A3E635) highlights on clean white (#FAFAFA) backgrounds, soft green-tinted contrast sections (#F0FDF4). No black anywhere.
 - **Fonts**: Space Grotesk (headings) + DM Sans (body text)
-- **Design Style**: Confident, approachable, warm enterprise feel with amber-tinted grid patterns and golden radial glows. Dark text on gold buttons.
+- **Design Style**: Clean, light, modern with lime-tinted grid patterns and green radial glows. Deep green text on lime buttons for contrast. Entirely light color scheme — no dark/black sections.
 
 ## Color System (CSS Variables)
 
 | Variable | Light Mode | Purpose |
 |----------|-----------|---------|
-| `--accent` | #D97706 (Amber Gold) | Primary brand color |
-| `--highlight` | #F59E0B (Bright Amber) | Special badges, pops |
-| `--foreground` | #1C1917 (Warm Black) | Text color |
-| `--background` | #FAFAF9 (Warm White) | Page background |
-| `--surface` | #F5F5F4 (Stone 100) | Alternate section backgrounds |
-| `--dark` | #1C1917 (Warm Dark) | Dark section backgrounds |
-| `--border` | #E7E5E4 (Stone 200) | Borders and dividers |
+| `--accent` | #84CC16 (Electric Lime) | Primary brand color |
+| `--highlight` | #A3E635 (Bright Lime) | Special badges, pops |
+| `--foreground` | #374151 (Gray 700) | Text color |
+| `--background` | #FAFAFA (Clean White) | Page background |
+| `--surface` | #F5F5F5 (Neutral 100) | Alternate section backgrounds |
+| `--dark` | #F0FDF4 (Green 50) | Contrast section backgrounds |
+| `--border` | #E5E5E5 (Neutral 200) | Borders and dividers |
 
 ## Pages
 
@@ -31,12 +31,12 @@
 2. **Hero Section** — "Trusted by 500+ Enterprise Teams" badge, large headline with gradient text, two CTAs (Start Free Trial + Book a Demo), compliance badges (SOC2, GDPR, HIPAA, ISO 27001, CCPA), and stats row (99.99% Uptime, 500+ Enterprises, $2.4B Protected).
 3. **Logo Marquee** — Two rows of company logos scrolling in opposite directions. Hover to pause. 32 company names displayed. Faded edges with gradient mask.
 4. **Features Section** — Bento grid layout with 7 feature cards: Automated Compliance, Real-Time Threat Detection, Access Management, Data Encryption, Audit Trail, Vendor Risk Management, Incident Response. Each with SVG icon.
-5. **ROI Calculator** — Interactive section on dark background. Three sliders (employees, average salary, hours saved per week). Real-time calculation shows annual savings, platform cost, net savings, and ROI percentage. "Get a Custom ROI Report" CTA.
+5. **ROI Calculator** — Interactive section on soft green background. Three sliders (employees, average salary, hours saved per week). Real-time calculation shows annual savings, platform cost, net savings, and ROI percentage. "Get a Custom ROI Report" CTA.
 6. **Case Studies** — Three cards: FinanceFlow (3.2x faster audits), MediConnect ($4.2M saved), ScaleOps (47% revenue increase). Each with metrics, description, quote, and author.
 7. **Security & Compliance** — 12-card grid covering SOC 2, GDPR, HIPAA, ISO 27001, AES-256 encryption, Zero Trust, Pen Testing, Incident Response, Audit Logging, SSO/MFA, Data Residency, Vendor Management. Bottom CTA banner for custom security reviews.
 8. **Integration Grid** — 9 categories (CRM, DevOps, Cloud, Identity, Communication, HR, Finance, Data, Productivity) with 54 named integrations. Hover effects on each.
 9. **Pricing Table** — Three tiers (Growth $499/mo, Business $1,299/mo, Enterprise Custom) with annual/monthly toggle (20% annual discount). Full feature comparison matrix below with 14 comparison rows.
-10. **Contact Section** — Split layout on dark background. Left: benefits list, trust stats (500+ Companies, 98% Retention, 4.9/5 G2). Right: contact form with name, email, company, company size dropdown, and message. Success state after submission.
+10. **Contact Section** — Split layout on soft green background. Left: benefits list, trust stats (500+ Companies, 98% Retention, 4.9/5 G2). Right: contact form with name, email, company, company size dropdown, and message. Success state after submission.
 11. **Footer** — Multi-column with Product, Solutions, Resources, Company links. Social icons (Twitter, LinkedIn, GitHub). Bottom bar with copyright and legal links.
 
 ## Components
@@ -78,4 +78,5 @@
 ## Recent Changes
 
 - 2026-02-17: Created complete TrustScale B2B Enterprise SaaS landing page template with all 11 sections
-- 2026-02-17: Updated color theme to "Warm Authority" — amber gold accent, warm stone neutrals, approachable dark sections
+- 2026-02-17: Updated color theme to "Graphite & Lime" — electric lime accent, neutral graphite, sharp modern feel
+- 2026-02-17: Removed all black colors — replaced dark sections with soft green tints, text changed to gray-700, buttons use deep green text instead of near-black. Fully light, no-black design.
